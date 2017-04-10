@@ -1,5 +1,7 @@
 https://caliburn.codeplex.com/documentation
 
+**ATTENTION:** If you're volunteering to copy over a docs page - please add your name next to the page.
+
 ## Soup to Nuts
 * Basic Configuration, Actions and Conventions
 * Customizing The Bootstrapper
