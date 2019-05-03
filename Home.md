@@ -1,4 +1,4 @@
-## Caliburn Miccro
+## Caliburn Micro
 Documentation for _a_ version of Caliburn. Explains many of the same concepts.
 https://caliburnmicro.com/
 
